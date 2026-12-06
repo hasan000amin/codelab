@@ -1,0 +1,1 @@
+import{n as a,o as s,c,d as e,q as _,b as r,t as d,v as i}from"./6glB9Iw8.js";const l={},f={id:"app"};function m(t,p){const o=_,n=i;return s(),c("div",null,[e(o),r("main",f,[d(t.$slots,"default")]),e(n)])}const x=a(l,[["render",m]]);export{x as default};
