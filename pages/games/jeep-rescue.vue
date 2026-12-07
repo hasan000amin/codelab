@@ -63,7 +63,7 @@
 
     <div class="notice">
       <p><strong style="color:#fff">Quick facts:</strong> Free to play &bull; Play fully offline &bull; English &amp; Indonesian &bull; Premium unlocks all missions + Endless mode &bull; Content rating: Everyone</p>
-      <p style="margin-top:10px">Jeep Rescue: Convoy Shooter is covered by our <NuxtLink to="/privacy-policy">Privacy Policy</NuxtLink> and <NuxtLink to="/terms-of-service">Terms of Service</NuxtLink>.</p>
+      <p style="margin-top:10px">Jeep Rescue: Convoy Shooter is covered by our <NuxtLink to="/privacy">Privacy Policy</NuxtLink> and <NuxtLink to="/terms">Terms of Service</NuxtLink>.</p>
     </div>
   </div>
 </section>

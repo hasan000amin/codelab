@@ -53,10 +53,14 @@ export default defineNuxtConfig({
     }
   },
   css: ['~/assets/css/main.css'],
+  routeRules: {
+    '/privacy-policy': { redirect: '/privacy' },
+    '/terms-of-service': { redirect: '/terms' }
+  },
   nitro: {
     prerender: {
       crawlLinks: true,
-      routes: ['/', '/about', '/games', '/games/jeep-rescue', '/privacy', '/terms', '/privacy-policy', '/terms-of-service']
+      routes: ['/', '/about', '/games', '/games/jeep-rescue', '/privacy', '/terms']
     }
   }
 })

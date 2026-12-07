@@ -8,7 +8,7 @@
       <div class="legal-hero-content">
         <p class="mono kicker" style="margin-bottom:12px">Our Games</p>
         <h1>One game out in the wild, three more worlds <em>on the way</em></h1>
-        <p class="legal-lede">Jeep Rescue: Convoy Shooter is out now on Google Play — our first released game. The three titles below it are concept games currently in development at Codelab Game Studio. They have not been released yet and are not available for download. This page presents the design concepts only. Final features, pricing, and release dates will be announced once development is complete.</p>
+        <p class="legal-lede">Jeep Rescue: Convoy Shooter is out now on Google Play — our first released game. The three titles below are concept games in development at Codelab Game Studio: not released yet, not available for download. Final features, pricing, and release dates will be announced once development is complete.</p>
         <div class="legal-badges" aria-label="Games highlights"><span class="legal-badge">1 game released</span><span class="legal-badge">3 concepts in development</span><span class="legal-badge">Android</span></div>
         <div class="legal-controls"><span class="legal-hint">Drag to face the invasion &bull; Move for parallax</span><button type="button" class="legal-pause" data-legal-pause="games" aria-pressed="false">Pause 3D</button></div>
         <div class="legal-stats"><div class="legal-stat"><b>1</b><span>Released game</span></div><div class="legal-stat"><b>3</b><span>Concept games</span></div><div class="legal-stat"><b>Android</b><span>On Google Play</span></div></div>
@@ -17,43 +17,49 @@
   </div>
   <section class="block" style="padding-top:26px">
     <div class="wrap">
-      <div class="notice concept-note" style="margin-top:0">
-        <p><strong>Available now:</strong> Jeep Rescue: Convoy Shooter is out on Google Play. The three games below it are concepts in development — not released yet, and not available for download. Their screenshots show concept art for each project.</p>
-      </div>
-      <article class="feature">
-        <img loading="lazy" decoding="async" src="/assets/jeep-rescue-banner.webp" alt="Jeep Rescue feature graphic: a green military jeep in a desert canyon with the game title">
-        <div class="body">
-          <p class="mono" style="color:var(--amber)">First Release // Available Now on Google Play</p>
-          <h3 style="margin-top:10px">Jeep Rescue: Convoy Shooter</h3>
-          <div class="tags"><span class="tag hot">Released</span><span class="tag hot">Available Now</span><span class="tag">Top-Down Action</span><span class="tag">Rescue</span><span class="tag">Android</span></div>
-          <p>Our first released game. Drive your jeep deep behind enemy lines, break into the barracks, pick up the prisoners, and get them to the helipad before the helicopter leaves without you.</p>
+      <p class="mono kicker">Out Now // First Release</p>
+      <h2 class="title">Jeep Rescue is live</h2>
+      <article class="showcase">
+        <img class="showcase-banner" loading="lazy" decoding="async" src="/assets/jeep-rescue-banner.webp" alt="Jeep Rescue feature graphic: a green military jeep in a desert canyon with the game title">
+        <div class="showcase-body">
+          <div class="showcase-head">
+            <img class="showcase-icon" loading="lazy" decoding="async" src="/assets/jeep-rescue-icon.webp" alt="Jeep Rescue app icon: a top-down military jeep carrying a red cross supply crate">
+            <div>
+              <p class="mono" style="color:var(--amber)">First Release // Available Now on Google Play</p>
+              <h3>Jeep Rescue: Convoy Shooter</h3>
+              <div class="tags"><span class="tag hot">Released</span><span class="tag hot">Available Now</span><span class="tag">Top-Down Action</span><span class="tag">Rescue</span><span class="tag">Android</span><span class="tag">Free</span></div>
+            </div>
+          </div>
+          <p style="margin-top:18px">Our first released game. Drive your jeep deep behind enemy lines, break into the barracks, pick up the prisoners, and get them to the helipad before the helicopter leaves without you.</p>
           <ul class="feat">
             <li>40 missions across 8 operations — desert, savanna, jungle, riverside, canyon, highlands, foundry, and enemy HQ</li>
             <li>Free to play, fully offline, in English and Indonesian</li>
             <li>Premium unlocks all missions + Endless Convoy Mode</li>
           </ul>
-          <div style="display:flex;gap:14px;align-items:center;flex-wrap:wrap">
-            <a href="https://play.google.com/store/apps/details?id=id.my.codelab.jeeprescue" target="_blank" rel="noopener" style="display:inline-flex"><img src="/assets/google-play-badge.png" alt="Get it on Google Play" width="180" height="70" loading="lazy" decoding="async" style="display:block;height:56px;width:auto"></a>
+          <div class="showcase-cta">
+            <a class="gp-badge" href="https://play.google.com/store/apps/details?id=id.my.codelab.jeeprescue" target="_blank" rel="noopener"><img src="/assets/google-play-badge.png" alt="Get it on Google Play" width="180" height="70" loading="lazy" decoding="async"></a>
             <NuxtLink class="btn btn-ghost" to="/games/jeep-rescue">View game details &rarr;</NuxtLink>
           </div>
         </div>
       </article>
-      <article class="feature">
-        <img loading="lazy" decoding="async" src="/assets/feature.webp" alt="Concept art: a starship flying over a crimson alien planet with giant mushroom rock formations">
-        <div class="body">
-          <p class="mono" style="color:var(--amber)">Concept Game // Coming Soon</p>
-          <h3 style="margin-top:10px">Stellar Drift: Odyssey</h3>
-          <div class="tags"><span class="tag hot">Concept</span><span class="tag hot">Coming Soon</span><span class="tag">Space Exploration</span><span class="tag">Adventure</span><span class="tag">Android</span></div>
-          <p>This is a design concept currently in development, not a released game. The concept: pilot the Nexus Explorer, SC-07, across a procedurally generated galaxy. Land on crimson desert worlds, catalog glowing fungal forests, trade at orbital stations, and push further from the galactic core than anyone before you.</p>
-          <ul class="feat">
-            <li>Planned: seamless flight from orbit to planet surface</li>
-            <li>Planned: creature, flora, and mineral discovery log</li>
-            <li>Planned: starship upgrades, suit crafting, and survival systems</li>
-            <li>In development for Android, release date to be announced</li>
-          </ul>
-        </div>
-      </article>
-      <div class="grid2">
+
+      <p class="mono kicker" style="margin-top:64px">In Development // Concept Games</p>
+      <h2 class="title">Three worlds on the way</h2>
+      <p class="sub">Design concepts currently in development — a different corner of the Codelab universe each. None of the three below is released yet.</p>
+      <div class="grid3">
+        <article class="game-card">
+          <img loading="lazy" decoding="async" src="/assets/feature.webp" alt="Concept art: a starship flying over a crimson alien planet with giant mushroom rock formations">
+          <div class="body">
+            <h3>Stellar Drift: Odyssey</h3>
+            <div class="tags"><span class="tag hot">Concept</span><span class="tag hot">Coming Soon</span><span class="tag">Space Exploration</span><span class="tag">Adventure</span><span class="tag">Android</span></div>
+            <p>A concept game in development, not yet released. The concept: pilot the Nexus Explorer, SC-07, across a procedurally generated galaxy. Land on crimson desert worlds, catalog glowing fungal forests, trade at orbital stations, and push further from the galactic core than anyone before you.</p>
+            <ul class="feat">
+              <li>Planned: seamless flight from orbit to planet surface</li>
+              <li>Planned: creature, flora, and mineral discovery log</li>
+              <li>Planned: starship upgrades, suit crafting, and survival systems</li>
+            </ul>
+          </div>
+        </article>
         <article class="game-card">
           <img loading="lazy" decoding="async" src="/assets/game-1.webp" alt="Concept art: a diver explorer among glowing alien coral and jellyfish in a deep alien ocean">
           <div class="body">
@@ -82,7 +88,7 @@
         </article>
       </div>
       <div class="notice concept-note">
-        <p><strong>Please note:</strong> Stellar Drift: Odyssey, Abyssal Frontier, and Frontier Worlds are concept games in development at Codelab Game Studio. These three titles are not released, and are not available for download or on Google Play yet. This page presents the design concepts only, and final games may differ from the concepts shown.</p>
+        <p><strong>Please note:</strong> Stellar Drift: Odyssey, Abyssal Frontier, and Frontier Worlds are concept games in development at Codelab Game Studio. None of them has been released, and none is available for download or on Google Play yet. This page presents the design concepts only, and final games may differ from the concepts shown.</p>
       </div>
     </div>
   </section>

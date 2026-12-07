@@ -11,14 +11,14 @@ hosting on GitHub Pages with the custom domain at the root.
 | `/` | Home — hero with live Three.js ringed planet |
 | `/about` | About the studio |
 | `/games` | Concept games — alien invasion 3D stage |
-| `/privacy` | Privacy Policy — black hole 3D stage |
-| `/terms` | Terms of Service — starship traffic 3D stage |
-| `/privacy-policy` | Privacy Policy: Jeep Rescue (EN + ID, standalone) |
-| `/terms-of-service` | Terms of Service: Jeep Rescue (EN + ID, standalone) |
+| `/privacy` | Privacy Policy — black hole 3D stage (bilingual EN + ID) |
+| `/terms` | Terms of Service — starship traffic 3D stage (bilingual EN + ID) |
+| `/privacy-policy` | Redirects to `/privacy` |
+| `/terms-of-service` | Redirects to `/terms` |
 
 The old `/privacy-policy.html` and `/terms-of-service.html` URLs still work:
-they are tiny meta-refresh redirects to the clean routes (kept because the
-Google Play listings link to them). The sitemap uses the clean URLs.
+they are tiny meta-refresh redirects to the main policy pages (kept because the
+Google Play listings link to them). The sitemap uses the canonical URLs.
 
 ## Develop
 

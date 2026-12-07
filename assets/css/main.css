@@ -100,11 +100,25 @@ h2.title{font-size:clamp(1.5rem,3.6vw,2.4rem);text-transform:uppercase;max-width
 .textlink{font-weight:700;text-decoration:none}
 .textlink:hover{text-decoration:underline}
 .feature{display:grid;grid-template-columns:1.15fr .85fr;gap:0;margin-top:42px;background:var(--panel);border:1px solid var(--line-soft);border-radius:var(--radius);overflow:hidden}
-.feature img{height:100%;object-fit:cover;min-height:320px}
+.feature>img{width:100%;height:100%;object-fit:cover;min-height:320px}
 .feature .body{padding:38px}
 .feature h3{font-size:1.4rem}
 .feature p{color:var(--muted)}
-@media(max-width:880px){.feature{grid-template-columns:1fr} .feature img{min-height:220px}}
+@media(max-width:880px){.feature{grid-template-columns:1fr} .feature>img{min-height:220px}}
+
+/* Released game showcase — banner full width at its own aspect ratio, never cropped;
+   the Play badge keeps its own size (not stretched by any generic img rule) */
+.showcase{margin-top:42px;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.showcase-banner{display:block;width:100%;height:auto;aspect-ratio:1024/500;object-fit:cover}
+.showcase-body{padding:28px 34px 34px}
+.showcase-head{display:flex;gap:22px;align-items:flex-start}
+.showcase-icon{width:88px;height:88px;border-radius:20px;border:1px solid var(--line-soft);flex:none}
+.showcase-head h3{font-size:1.5rem;margin-top:8px}
+.showcase-body p{color:var(--muted)}
+.showcase-cta{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin-top:6px}
+.gp-badge{display:inline-flex}
+.gp-badge img{display:block;height:56px;width:auto}
+@media(max-width:880px){.showcase-body{padding:22px 22px 26px}.showcase-icon{width:64px;height:64px;border-radius:16px}}
 ul.feat{list-style:none;padding:0;margin:18px 0 24px}
 ul.feat li{padding:9px 0 9px 28px;position:relative;color:#d9ebe8;border-bottom:1px dashed var(--line-soft)}
 ul.feat li::before{content:"";position:absolute;left:2px;top:17px;width:8px;height:8px;transform:rotate(45deg);background:var(--teal)}

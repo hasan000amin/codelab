@@ -13,7 +13,7 @@
       </div>
       <div class="hud" role="list" aria-label="Studio highlights">
         <div role="listitem"><b>18 Quintillion</b><span>Procedural planets</span></div>
-        <div role="listitem"><b>1</b><span>Game released on Google Play</span></div>
+        <div role="listitem"><b>1</b><span>Game released</span></div>
         <div role="listitem"><b>Android</b><span>On Google Play</span></div>
       </div>
       <div class="orbit-bar">
@@ -46,19 +46,25 @@
         </article>
       </div>
 
-      <article class="feature">
-        <img loading="lazy" decoding="async" src="/assets/jeep-rescue-banner.webp" alt="Jeep Rescue feature graphic: a green military jeep in a desert canyon with the game title">
-        <div class="body">
-          <p class="mono" style="color:var(--amber)">First Release // Available Now on Google Play</p>
-          <h3 style="margin-top:10px">Jeep Rescue: Convoy Shooter</h3>
-          <p>Our first released game. Drive your jeep deep behind enemy lines, break into the barracks, pick up the prisoners, and get them to the helipad before the helicopter leaves without you.</p>
+      <article class="showcase">
+        <img class="showcase-banner" loading="lazy" decoding="async" src="/assets/jeep-rescue-banner.webp" alt="Jeep Rescue feature graphic: a green military jeep in a desert canyon with the game title">
+        <div class="showcase-body">
+          <div class="showcase-head">
+            <img class="showcase-icon" loading="lazy" decoding="async" src="/assets/jeep-rescue-icon.webp" alt="Jeep Rescue app icon: a top-down military jeep carrying a red cross supply crate">
+            <div>
+              <p class="mono" style="color:var(--amber)">First Release // Available Now on Google Play</p>
+              <h3 style="margin-top:10px">Jeep Rescue: Convoy Shooter</h3>
+              <div class="tags"><span class="tag hot">Released</span><span class="tag hot">Available Now</span><span class="tag">Top-Down Action</span><span class="tag">Rescue</span><span class="tag">Android</span><span class="tag">Free</span></div>
+            </div>
+          </div>
+          <p style="margin-top:18px">Our first released game. Drive your jeep deep behind enemy lines, break into the barracks, pick up the prisoners, and get them to the helipad before the helicopter leaves without you.</p>
           <ul class="feat">
             <li>40 missions across 8 operations — desert, savanna, jungle, riverside, canyon, highlands, foundry, and enemy HQ</li>
             <li>Top-down arcade rescue action — free to play, fully offline</li>
             <li>English &amp; Indonesian, on Android</li>
           </ul>
-          <div style="display:flex;gap:14px;align-items:center;flex-wrap:wrap">
-            <a href="https://play.google.com/store/apps/details?id=id.my.codelab.jeeprescue" target="_blank" rel="noopener" style="display:inline-flex"><img src="/assets/google-play-badge.png" alt="Get it on Google Play" width="180" height="70" loading="lazy" decoding="async" style="display:block;height:56px;width:auto"></a>
+          <div class="showcase-cta">
+            <a class="gp-badge" href="https://play.google.com/store/apps/details?id=id.my.codelab.jeeprescue" target="_blank" rel="noopener"><img src="/assets/google-play-badge.png" alt="Get it on Google Play" width="180" height="70" loading="lazy" decoding="async"></a>
             <NuxtLink class="btn btn-ghost" to="/games/jeep-rescue">View game details &rarr;</NuxtLink>
           </div>
         </div>
