@@ -1,0 +1,17 @@
+# Nuxt build output
+.nuxt
+.output
+dist
+
+# Dependencies
+node_modules
+
+# Env & secrets
+.env
+.env.*
+
+# Logs
+*.log
+
+# OS
+.DS_Store

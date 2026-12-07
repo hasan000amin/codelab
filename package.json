@@ -1,0 +1,1 @@
+{"dependencies":{"nuxt":"^3","three":"0.186.0"},"name":"codelab-nuxt","private":true,"scripts":{"build":"nuxt build","dev":"nuxt dev","generate":"nuxt generate","postinstall":"nuxt prepare","preview":"nuxt preview"},"type":"module"}
