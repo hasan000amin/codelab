@@ -13,7 +13,7 @@
       </div>
       <div class="hud" role="list" aria-label="Studio highlights">
         <div role="listitem"><b>18 Quintillion</b><span>Procedural planets</span></div>
-        <div role="listitem"><b>3</b><span>Games in the universe</span></div>
+        <div role="listitem"><b>1</b><span>Game released on Google Play</span></div>
         <div role="listitem"><b>Android</b><span>On Google Play</span></div>
       </div>
       <div class="orbit-bar">
@@ -47,17 +47,20 @@
       </div>
 
       <article class="feature">
-        <img loading="lazy" decoding="async" src="/assets/feature.webp" alt="A starship flying low over a crimson alien planet with giant mushroom rock formations and glowing turquoise flora">
+        <img loading="lazy" decoding="async" src="/assets/jeep-rescue-banner.webp" alt="Jeep Rescue feature graphic: a green military jeep in a desert canyon with the game title">
         <div class="body">
-          <p class="mono" style="color:var(--amber)">Flagship Title // Now Boarding</p>
-          <h3 style="margin-top:10px">Stellar Drift: Odyssey</h3>
-          <p>Our flagship exploration odyssey. Pilot the Nexus Explorer across a living galaxy of crimson deserts, glowing fungal forests, and oceans that hide entire civilizations.</p>
+          <p class="mono" style="color:var(--amber)">First Release // Available Now on Google Play</p>
+          <h3 style="margin-top:10px">Jeep Rescue: Convoy Shooter</h3>
+          <p>Our first released game. Drive your jeep deep behind enemy lines, break into the barracks, pick up the prisoners, and get them to the helipad before the helicopter leaves without you.</p>
           <ul class="feat">
-            <li>Procedural planets, creatures, and star systems</li>
-            <li>Starship flight, ground exploration, and base building</li>
-            <li>Free to play on Android, with optional in-app purchases</li>
+            <li>40 missions across 8 operations — desert, savanna, jungle, riverside, canyon, highlands, foundry, and enemy HQ</li>
+            <li>Top-down arcade rescue action — free to play, fully offline</li>
+            <li>English &amp; Indonesian, on Android</li>
           </ul>
-          <NuxtLink class="btn btn-primary" to="/games">See All Games</NuxtLink>
+          <div style="display:flex;gap:14px;align-items:center;flex-wrap:wrap">
+            <a href="https://play.google.com/store/apps/details?id=id.my.codelab.jeeprescue" target="_blank" rel="noopener" style="display:inline-flex"><img src="/assets/google-play-badge.png" alt="Get it on Google Play" width="180" height="70" loading="lazy" decoding="async" style="display:block;height:56px;width:auto"></a>
+            <NuxtLink class="btn btn-ghost" to="/games/jeep-rescue">View game details &rarr;</NuxtLink>
+          </div>
         </div>
       </article>
     </div>
@@ -88,7 +91,7 @@
         </article>
       </div>
       <div class="notice">
-        <p><strong style="color:#fff">Playing on Android?</strong> All Codelab Game Studio titles are published on Google Play. Our <NuxtLink to="/privacy">Privacy Policy</NuxtLink> and <NuxtLink to="/terms">Terms of Service</NuxtLink> explain exactly what data our games use and the rules that apply when you play.</p>
+        <p><strong style="color:#fff">Playing on Android?</strong> Our first game, Jeep Rescue: Convoy Shooter, is available now on Google Play. Our other titles are still in development. Our <NuxtLink to="/privacy">Privacy Policy</NuxtLink> and <NuxtLink to="/terms">Terms of Service</NuxtLink> explain exactly what data our games use and the rules that apply when you play.</p>
       </div>
     </div>
   </section>
@@ -98,8 +101,8 @@
 <script setup>
 useSeoMeta({
   title: 'Codelab Game Studio',
-  description: 'Codelab Game Studio is an independent game studio crafting vast space exploration adventures for Android on Google Play. Explore infinite worlds, discover alien life, and build your frontier.',
+  description: 'Codelab Game Studio is an independent game studio. Our first game, Jeep Rescue: Convoy Shooter, is out now on Google Play — a top-down arcade rescue game for Android. More worlds are in development.',
   ogTitle: 'Codelab Game Studio',
-  ogDescription: 'Codelab Game Studio is an independent game studio crafting vast space exploration adventures for Android on Google Play. Explore infinite worlds, discover alien life, and build your frontier.'
+  ogDescription: 'Codelab Game Studio is an independent game studio. Our first game, Jeep Rescue: Convoy Shooter, is out now on Google Play — a top-down arcade rescue game for Android. More worlds are in development.'
 })
 </script>

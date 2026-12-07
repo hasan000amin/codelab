@@ -7,19 +7,37 @@
       <div class="legal-hero-top"><span class="legal-live">Live 3D &bull; Alien Invasion</span><span class="legal-coord">Sector // Invasion Front 03</span></div>
       <div class="legal-hero-content">
         <p class="mono kicker" style="margin-bottom:12px">Our Games</p>
-        <h1>One universe, three ways to get <em>lost</em> in it</h1>
-        <p class="legal-lede">All three titles below are concept games currently in development at Codelab Game Studio. They have not been released yet and are not available for download. This page presents the design concepts only. Final features, pricing, and release dates will be announced once development is complete.</p>
-        <div class="legal-badges" aria-label="Games highlights"><span class="legal-badge">Concept showcase</span><span class="legal-badge">In development</span><span class="legal-badge">Not yet released</span></div>
+        <h1>One game out in the wild, three more worlds <em>on the way</em></h1>
+        <p class="legal-lede">Jeep Rescue: Convoy Shooter is out now on Google Play — our first released game. The three titles below it are concept games currently in development at Codelab Game Studio. They have not been released yet and are not available for download. This page presents the design concepts only. Final features, pricing, and release dates will be announced once development is complete.</p>
+        <div class="legal-badges" aria-label="Games highlights"><span class="legal-badge">1 game released</span><span class="legal-badge">3 concepts in development</span><span class="legal-badge">Android</span></div>
         <div class="legal-controls"><span class="legal-hint">Drag to face the invasion &bull; Move for parallax</span><button type="button" class="legal-pause" data-legal-pause="games" aria-pressed="false">Pause 3D</button></div>
-        <div class="legal-stats"><div class="legal-stat"><b>3</b><span>Concept games</span></div><div class="legal-stat"><b>Android</b><span>In development for</span></div><div class="legal-stat"><b>TBA</b><span>Release dates</span></div></div>
+        <div class="legal-stats"><div class="legal-stat"><b>1</b><span>Released game</span></div><div class="legal-stat"><b>3</b><span>Concept games</span></div><div class="legal-stat"><b>Android</b><span>On Google Play</span></div></div>
       </div>
     </div>
   </div>
   <section class="block" style="padding-top:26px">
     <div class="wrap">
       <div class="notice concept-note" style="margin-top:0">
-        <p><strong>Concept showcase:</strong> every game on this page is a concept in development, not a released game. Nothing here is available on Google Play yet. Screenshots show concept art for each project.</p>
+        <p><strong>Available now:</strong> Jeep Rescue: Convoy Shooter is out on Google Play. The three games below it are concepts in development — not released yet, and not available for download. Their screenshots show concept art for each project.</p>
       </div>
+      <article class="feature">
+        <img loading="lazy" decoding="async" src="/assets/jeep-rescue-banner.webp" alt="Jeep Rescue feature graphic: a green military jeep in a desert canyon with the game title">
+        <div class="body">
+          <p class="mono" style="color:var(--amber)">First Release // Available Now on Google Play</p>
+          <h3 style="margin-top:10px">Jeep Rescue: Convoy Shooter</h3>
+          <div class="tags"><span class="tag hot">Released</span><span class="tag hot">Available Now</span><span class="tag">Top-Down Action</span><span class="tag">Rescue</span><span class="tag">Android</span></div>
+          <p>Our first released game. Drive your jeep deep behind enemy lines, break into the barracks, pick up the prisoners, and get them to the helipad before the helicopter leaves without you.</p>
+          <ul class="feat">
+            <li>40 missions across 8 operations — desert, savanna, jungle, riverside, canyon, highlands, foundry, and enemy HQ</li>
+            <li>Free to play, fully offline, in English and Indonesian</li>
+            <li>Premium unlocks all missions + Endless Convoy Mode</li>
+          </ul>
+          <div style="display:flex;gap:14px;align-items:center;flex-wrap:wrap">
+            <a href="https://play.google.com/store/apps/details?id=id.my.codelab.jeeprescue" target="_blank" rel="noopener" style="display:inline-flex"><img src="/assets/google-play-badge.png" alt="Get it on Google Play" width="180" height="70" loading="lazy" decoding="async" style="display:block;height:56px;width:auto"></a>
+            <NuxtLink class="btn btn-ghost" to="/games/jeep-rescue">View game details &rarr;</NuxtLink>
+          </div>
+        </div>
+      </article>
       <article class="feature">
         <img loading="lazy" decoding="async" src="/assets/feature.webp" alt="Concept art: a starship flying over a crimson alien planet with giant mushroom rock formations">
         <div class="body">
@@ -64,7 +82,7 @@
         </article>
       </div>
       <div class="notice concept-note">
-        <p><strong>Please note:</strong> Stellar Drift: Odyssey, Abyssal Frontier, and Frontier Worlds are concept games in development at Codelab Game Studio. None of them has been released, and none is available for download or on Google Play yet. This page presents the design concepts only, and final games may differ from the concepts shown.</p>
+        <p><strong>Please note:</strong> Stellar Drift: Odyssey, Abyssal Frontier, and Frontier Worlds are concept games in development at Codelab Game Studio. These three titles are not released, and are not available for download or on Google Play yet. This page presents the design concepts only, and final games may differ from the concepts shown.</p>
       </div>
     </div>
   </section>
@@ -74,8 +92,8 @@
 <script setup>
 useSeoMeta({
   title: 'Games | Codelab Game Studio',
-  description: 'Explore the games of Codelab Game Studio: vast procedurally generated space adventures for Android on Google Play.',
+  description: 'Jeep Rescue: Convoy Shooter is out now on Google Play — the first released game from Codelab Game Studio. Plus three concept games in development: Stellar Drift: Odyssey, Abyssal Frontier, and Frontier Worlds.',
   ogTitle: 'Games | Codelab Game Studio',
-  ogDescription: 'Explore the games of Codelab Game Studio: vast procedurally generated space adventures for Android on Google Play.'
+  ogDescription: 'Jeep Rescue: Convoy Shooter is out now on Google Play — the first released game from Codelab Game Studio. Plus three concept games in development: Stellar Drift: Odyssey, Abyssal Frontier, and Frontier Worlds.'
 })
 </script>
