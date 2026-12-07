@@ -1,0 +1,1 @@
+import{n as a,o as s,c,f as e,t as _,e as r,v as d,x as f}from"./B2RM05-M.js";const i={},l={id:"app"};function m(t,p){const o=_,n=f;return s(),c("div",null,[e(o),r("main",l,[d(t.$slots,"default")]),e(n)])}const x=a(i,[["render",m]]);export{x as default};
