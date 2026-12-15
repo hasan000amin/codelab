@@ -7,18 +7,18 @@
       <div class="legal-hero-top"><span class="legal-live">Live 3D &bull; Alien Invasion</span><span class="legal-coord">Sector // Invasion Front 03</span></div>
       <div class="legal-hero-content">
         <p class="mono kicker" style="margin-bottom:12px">Our Games</p>
-        <h1>One game out in the wild, three more worlds <em>on the way</em></h1>
-        <p class="legal-lede">Jeep Rescue: Convoy Shooter is out now on Google Play — our first released game. The three titles below are concept games in development at Codelab Game Studio: not released yet, not available for download. Final features, pricing, and release dates will be announced once development is complete.</p>
-        <div class="legal-badges" aria-label="Games highlights"><span class="legal-badge">1 game released</span><span class="legal-badge">3 concepts in development</span><span class="legal-badge">Android</span></div>
+        <h1>Two games out in the wild, three more worlds <em>on the way</em></h1>
+        <p class="legal-lede">Jeep Rescue: Convoy Shooter and Sunny Spot: Cat Logic are out now on Google Play. The three concept titles below are concept games in development at Codelab Game Studio: not released yet, not available for download. Final features, pricing, and release dates will be announced once development is complete.</p>
+        <div class="legal-badges" aria-label="Games highlights"><span class="legal-badge">2 games released</span><span class="legal-badge">3 concepts in development</span><span class="legal-badge">Android</span></div>
         <div class="legal-controls"><span class="legal-hint">Drag to face the invasion &bull; Move for parallax</span><button type="button" class="legal-pause" data-legal-pause="games" aria-pressed="false">Pause 3D</button></div>
-        <div class="legal-stats"><div class="legal-stat"><b>1</b><span>Released game</span></div><div class="legal-stat"><b>3</b><span>Concept games</span></div><div class="legal-stat"><b>Android</b><span>On Google Play</span></div></div>
+        <div class="legal-stats"><div class="legal-stat"><b>2</b><span>Released games</span></div><div class="legal-stat"><b>3</b><span>Concept games</span></div><div class="legal-stat"><b>Android</b><span>On Google Play</span></div></div>
       </div>
     </div>
   </div>
   <section class="block" style="padding-top:26px">
     <div class="wrap">
-      <p class="mono kicker">Out Now // First Release</p>
-      <h2 class="title">Jeep Rescue is live</h2>
+      <p class="mono kicker">Out Now // Released Games</p>
+      <h2 class="title">Jeep Rescue and Sunny Spot are live</h2>
       <article class="showcase">
         <img class="showcase-banner" loading="lazy" decoding="async" src="/assets/jeep-rescue-banner.webp" alt="Jeep Rescue feature graphic: a green military jeep in a desert canyon with the game title">
         <div class="showcase-body">
@@ -39,6 +39,27 @@
           <div class="showcase-cta">
             <a class="gp-badge" href="https://play.google.com/store/apps/details?id=id.my.codelab.jeeprescue" target="_blank" rel="noopener"><img src="/assets/google-play-badge.png" alt="Get it on Google Play" width="180" height="70" loading="lazy" decoding="async"></a>
             <NuxtLink class="btn btn-ghost" to="/games/jeep-rescue">View game details &rarr;</NuxtLink>
+          </div>
+        </div>
+      </article>
+
+      <article class="showcase" style="margin-top:32px">
+        <div class="showcase-body">
+          <div class="showcase-head">
+            <div>
+              <p class="mono" style="color:var(--amber)">New Release // Available Now on Google Play</p>
+              <h3>Sunny Spot: Cat Logic</h3>
+              <div class="tags"><span class="tag hot">Released</span><span class="tag hot">Available Now</span><span class="tag">Cat Logic Puzzle</span><span class="tag">Casual</span><span class="tag">Android</span><span class="tag">Free</span></div>
+            </div>
+          </div>
+          <p style="margin-top:18px">A relaxing cat logic puzzle where every cat needs the right place. Place exactly one cat in every row, every column, and every colored region, with no two cats touching, even diagonally. Every puzzle has exactly one solution.</p>
+          <ul class="feat">
+            <li>100 levels across 10 themed stages, grids from 6x6 to 9x9</li>
+            <li>Free to play, works offline, in English or Indonesian</li>
+            <li>Premium unlocks all levels and removes ads</li>
+          </ul>
+          <div class="showcase-cta">
+            <a class="gp-badge" href="https://play.google.com/store/apps/details?id=id.my.codelab.sunnyspot" target="_blank" rel="noopener"><img src="/assets/google-play-badge.png" alt="Get it on Google Play" width="180" height="70" loading="lazy" decoding="async"></a>
           </div>
         </div>
       </article>
@@ -98,8 +119,8 @@
 <script setup>
 useSeoMeta({
   title: 'Games | Codelab Game Studio',
-  description: 'Jeep Rescue: Convoy Shooter is out now on Google Play — the first released game from Codelab Game Studio. Plus three concept games in development: Stellar Drift: Odyssey, Abyssal Frontier, and Frontier Worlds.',
+  description: 'Jeep Rescue: Convoy Shooter and Sunny Spot: Cat Logic are out now on Google Play from Codelab Game Studio. Plus three concept games in development: Stellar Drift: Odyssey, Abyssal Frontier, and Frontier Worlds.',
   ogTitle: 'Games | Codelab Game Studio',
-  ogDescription: 'Jeep Rescue: Convoy Shooter is out now on Google Play — the first released game from Codelab Game Studio. Plus three concept games in development: Stellar Drift: Odyssey, Abyssal Frontier, and Frontier Worlds.'
+  ogDescription: 'Jeep Rescue: Convoy Shooter and Sunny Spot: Cat Logic are out now on Google Play from Codelab Game Studio. Plus three concept games in development: Stellar Drift: Odyssey, Abyssal Frontier, and Frontier Worlds.'
 })
 </script>
