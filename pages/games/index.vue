@@ -44,8 +44,10 @@
       </article>
 
       <article class="showcase" style="margin-top:32px">
+        <img class="showcase-banner" loading="lazy" decoding="async" src="/assets/sunny-spot-banner.webp" alt="Sunny Spot feature graphic: cats sitting one per cell on a colorful logic grid in warm sunlight">
         <div class="showcase-body">
           <div class="showcase-head">
+            <img class="showcase-icon" loading="lazy" decoding="async" src="/assets/sunny-spot-icon.webp" alt="Sunny Spot app icon: an orange cat sitting in a sunny spot on a colorful puzzle grid">
             <div>
               <p class="mono" style="color:var(--amber)">New Release // Available Now on Google Play</p>
               <h3>Sunny Spot: Cat Logic</h3>
@@ -60,6 +62,7 @@
           </ul>
           <div class="showcase-cta">
             <a class="gp-badge" href="https://play.google.com/store/apps/details?id=id.my.codelab.sunnyspot" target="_blank" rel="noopener"><img src="/assets/google-play-badge.png" alt="Get it on Google Play" width="180" height="70" loading="lazy" decoding="async"></a>
+            <NuxtLink class="btn btn-ghost" to="/games/sunny-spot">View game details &rarr;</NuxtLink>
           </div>
         </div>
       </article>
