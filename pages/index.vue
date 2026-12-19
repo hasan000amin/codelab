@@ -13,7 +13,7 @@
       </div>
       <div class="hud" role="list" aria-label="Studio highlights">
         <div role="listitem"><b>18 Quintillion</b><span>Procedural planets</span></div>
-        <div role="listitem"><b>1</b><span>Game released</span></div>
+        <div role="listitem"><b>3</b><span>Games released</span></div>
         <div role="listitem"><b>Android</b><span>On Google Play</span></div>
       </div>
       <div class="orbit-bar">
@@ -97,7 +97,7 @@
         </article>
       </div>
       <div class="notice">
-        <p><strong style="color:#fff">Playing on Android?</strong> Our first game, Jeep Rescue: Convoy Shooter, is available now on Google Play. Our other titles are still in development. Our <NuxtLink to="/privacy">Privacy Policy</NuxtLink> and <NuxtLink to="/terms">Terms of Service</NuxtLink> explain exactly what data our games use and the rules that apply when you play.</p>
+        <p><strong style="color:#fff">Playing on Android?</strong> Jeep Rescue: Convoy Shooter, Sunny Spot: Cat Logic, and our latest release Nekosora: Find Hidden Cats are available now on Google Play. More titles are in development. Our <NuxtLink to="/privacy">Privacy Policy</NuxtLink> and <NuxtLink to="/terms">Terms of Service</NuxtLink> explain exactly what data our games use and the rules that apply when you play.</p>
       </div>
     </div>
   </section>
@@ -107,8 +107,8 @@
 <script setup>
 useSeoMeta({
   title: 'Codelab Game Studio',
-  description: 'Codelab Game Studio is an independent game studio. Our first game, Jeep Rescue: Convoy Shooter, is out now on Google Play — a top-down arcade rescue game for Android. More worlds are in development.',
+  description: 'Codelab Game Studio is an independent game studio. Jeep Rescue: Convoy Shooter, Sunny Spot: Cat Logic, and Nekosora: Find Hidden Cats are out now on Google Play for Android. More worlds are in development.',
   ogTitle: 'Codelab Game Studio',
-  ogDescription: 'Codelab Game Studio is an independent game studio. Our first game, Jeep Rescue: Convoy Shooter, is out now on Google Play — a top-down arcade rescue game for Android. More worlds are in development.'
+  ogDescription: 'Codelab Game Studio is an independent game studio. Jeep Rescue: Convoy Shooter, Sunny Spot: Cat Logic, and Nekosora: Find Hidden Cats are out now on Google Play for Android. More worlds are in development.'
 })
 </script>

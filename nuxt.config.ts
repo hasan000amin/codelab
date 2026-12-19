@@ -60,7 +60,7 @@ export default defineNuxtConfig({
   nitro: {
     prerender: {
       crawlLinks: true,
-      routes: ['/', '/about', '/games', '/games/jeep-rescue', '/games/sunny-spot', '/privacy', '/terms']
+      routes: ['/', '/about', '/games', '/games/jeep-rescue', '/games/sunny-spot', '/games/neko-sora', '/privacy', '/terms']
     }
   }
 })
